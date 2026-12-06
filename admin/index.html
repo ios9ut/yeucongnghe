@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quản trị — DigitalStore</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<header class="header"><div class="header-inner">
+  <a class="brand" href="../index.html">DigitalStore</a>
+  <nav class="nav"><a href="../index.html">Trang chủ</a><a href="../store.html">Cửa hàng</a><a href="../orders.html">Đơn hàng</a></nav>
+  <div class="header-actions"><a class="cart-link" href="../cart.html">Giỏ hàng<span class="cart-count">0</span></a><span id="authSlot"><a href="../login.html">Đăng nhập</a></span></div>
+  <button class="menu-toggle" id="menuToggle" aria-label="Menu">Menu</button>
+</div></header>
+
+<main class="wrap page-main" id="adminRoot">
+  <h1 class="page-title">Quản trị</h1>
+  <div class="empty" data-loading>Đang kiểm tra quyền…</div>
+  <div class="hidden" data-ready>
+    <div class="admin-stats">
+      <div class="panel"><span class="small muted">Sản phẩm</span><strong id="statProducts">—</strong></div>
+      <div class="panel"><span class="small muted">Đơn đã thanh toán (100 đơn gần nhất)</span><strong id="statPaid">—</strong></div>
+      <div class="panel"><span class="small muted">Doanh thu (100 đơn gần nhất)</span><strong id="statRevenue">—</strong></div>
+    </div>
+    <div class="admin-grid">
+      <section class="panel">
+        <h2>Thêm sản phẩm</h2>
+        <form id="adminProductForm">
+          <label>Tên<input name="name" required></label>
+          <label>Danh mục<select name="category" style="width:100%;padding:10px 12px;margin-top:6px"><option value="code">Code &amp; template</option><option value="ai">Công cụ AI &amp; sáng tạo</option><option value="design">Thiết kế</option><option value="learn">Tài liệu học</option></select></label>
+          <label>Giá (VNĐ, 0 = miễn phí)<input name="price" type="number" min="0" required></label>
+          <label>Mô tả<textarea name="description" rows="3" required></textarea></label>
+          <label>Đường dẫn file trong bucket “products”<input name="file_path" placeholder="vd: nova/nova-portfolio.zip"></label>
+          <button class="btn btn-accent btn-block" type="submit">Thêm sản phẩm</button>
+          <p class="small muted">Upload file ở Supabase → Storage → products trước, rồi điền đúng đường dẫn vào ô trên.</p>
+        </form>
+        <h2 style="margin-top:28px">Sản phẩm</h2>
+        <div id="adminProducts"></div>
+      </section>
+      <section class="panel"><h2>Đơn hàng gần đây</h2><div class="table-scroll" id="adminOrders"></div></section>
+    </div>
+  </div>
+</main>
+<footer class="wrap footer"><span>© 2026 DigitalStore</span><span><a href="../store.html">Cửa hàng</a> · <a href="../orders.html">Đơn hàng</a></span></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../assets/js/supabase-config.js"></script><script src="../assets/js/app.js"></script><script src="../assets/js/admin.js"></script>
+</body>
+</html>

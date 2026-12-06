@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thanh toán đơn hàng — DigitalStore</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="header"><div class="header-inner">
+  <a class="brand" href="index.html">DigitalStore</a>
+  <nav class="nav"><a href="index.html">Trang chủ</a><a href="store.html">Cửa hàng</a><a href="orders.html">Đơn hàng</a></nav>
+  <div class="header-actions"><a class="cart-link" href="cart.html">Giỏ hàng<span class="cart-count">0</span></a><span id="authSlot"><a href="login.html">Đăng nhập</a></span></div>
+  <button class="menu-toggle" id="menuToggle" aria-label="Menu">Menu</button>
+</div></header>
+
+<main class="wrap page-main narrow">
+  <h1 class="page-title">Thanh toán đơn hàng</h1>
+  <div id="payRoot"><div class="empty">Đang tải…</div></div>
+</main>
+<footer class="wrap footer"><span>© 2026 DigitalStore</span><span><a href="store.html">Cửa hàng</a> · <a href="orders.html">Đơn hàng</a></span></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="assets/js/supabase-config.js"></script><script src="assets/js/app.js"></script><script src="assets/js/pay.js"></script>
+</body>
+</html>

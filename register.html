@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đăng ký — DigitalStore</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="header"><div class="header-inner">
+  <a class="brand" href="index.html">DigitalStore</a>
+  <nav class="nav"><a href="index.html">Trang chủ</a><a href="store.html">Cửa hàng</a><a href="orders.html">Đơn hàng</a></nav>
+  <div class="header-actions"><a class="cart-link" href="cart.html">Giỏ hàng<span class="cart-count">0</span></a><span id="authSlot"><a href="login.html">Đăng nhập</a></span></div>
+  <button class="menu-toggle" id="menuToggle" aria-label="Menu">Menu</button>
+</div></header>
+
+<main class="auth-wrap">
+  <form class="panel auth-panel" id="registerForm">
+    <h1>Tạo tài khoản</h1>
+    <label>Họ và tên<input name="name" required autocomplete="name"></label>
+    <label>Email<input type="email" name="email" required autocomplete="email"></label>
+    <label>Mật khẩu (ít nhất 8 ký tự)<input type="password" name="password" minlength="8" required autocomplete="new-password"></label>
+    <button class="btn btn-block" type="submit">Tạo tài khoản</button>
+    <p class="auth-switch muted">Đã có tài khoản? <a href="login.html">Đăng nhập</a></p>
+  </form>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="assets/js/supabase-config.js"></script><script src="assets/js/supabase-auth.js"></script><script src="assets/js/app.js"></script>
+</body>
+</html>
